@@ -11,6 +11,7 @@ export default defineConfig({
                 'resources/js/auth.js',
                 'resources/js/dashboard.js',
                 'resources/js/users.js',
+                'resources/js/tickets.js',
             ],
             refresh: true,
         }),

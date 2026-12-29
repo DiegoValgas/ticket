@@ -19,6 +19,7 @@
     },
     "dependencies": {
         "bootstrap": "^5.3.8",
+        "maska": "^3.3.0",
         "vue-router": "^4.6.4"
     }
 }

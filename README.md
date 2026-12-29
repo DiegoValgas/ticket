@@ -1,4 +1,4 @@
-# Base
+# Ticket
 
 Aplicação de compra de ingressos para demonstração de integração de meios de pagamento.
 

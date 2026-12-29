@@ -69,6 +69,17 @@
                         <li class="nav-item">
                             <a
                                 class="nav-link"
+                                href="/app/tickets"
+                                :class="{ active: route.name?.startsWith('app.tickets.') ?? false }"
+                            >
+                                <i class="ph ph-ticket me-1" aria-hidden="true"></i>
+                                Ingressos
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a
+                                class="nav-link"
                                 href="/app/users"
                                 :class="{ active: route.name?.startsWith('app.users.') ?? false }"
                             >

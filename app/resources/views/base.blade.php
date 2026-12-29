@@ -8,7 +8,7 @@
         @yield('meta')
 
         {{-- Title --}}
-        <title>@yield('title', 'Base')</title>
+        <title>@yield('title', 'Ticket')</title>
 
         {{-- Styles --}}
         <link rel="stylesheet" href="{{ assets('styles/bootstrap.min.css') }}">

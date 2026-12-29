@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\App\UsersController;
 use App\Http\Controllers\App\AvatarController;
+use App\Http\Controllers\App\TicketsController;
 use Illuminate\Support\Facades\Route;
 
 /**
@@ -26,5 +27,16 @@ Route::prefix('users')->name('users.')->group(function () {
     Route::post('/', [UsersController::class, 'store'])->name('store');
     Route::put('/{user}', [UsersController::class, 'update'])->name('update');
     Route::delete('/{user}', [UsersController::class, 'destroy'])->name('destroy');
+});
+
+/**
+ * Ticket routes.
+ */
+Route::prefix('tickets')->name('tickets.')->group(function () {
+    Route::get('/', TicketsController::class)->name('index');
+    Route::get('/{ticket}', [TicketsController::class, 'edit'])->name('edit');
+    Route::post('/', [TicketsController::class, 'store'])->name('store');
+    Route::put('/{ticket}', [TicketsController::class, 'update'])->name('update');
+    Route::delete('/{ticket}', [TicketsController::class, 'destroy'])->name('destroy');
 });
 

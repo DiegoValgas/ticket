@@ -11,7 +11,7 @@
         @yield('meta')
 
         {{-- Title --}}
-        <title>@yield('title', 'Base')</title>
+        <title>@yield('title', 'Ticket')</title>
 
         @yield('app')
     </head>
