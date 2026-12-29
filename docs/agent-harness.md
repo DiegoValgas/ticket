@@ -49,6 +49,11 @@ Use os módulos vizinhos como padrão concreto e confira cada item aplicável no
 - **Vue:** separe cada recurso em pasta própria com `List.vue` e `Form.vue`, e declare rotas
   distintas para lista, cadastro e edição. Reutilize `Filters`, `Table`, `Pagination` e `FormField`
   quando apropriado. Exiba erros de validação junto aos campos e erros gerais no formulário.
+- **Formatação Vue/JavaScript:** mantenha cada linha de templates e JavaScript com no máximo
+  100 colunas. Quebre tags, atributos, objetos e chamadas longas em múltiplas linhas. No bloco
+  `<script setup>`, agrupe imports e declarações relacionadas, separando os grupos por uma linha
+  em branco; separe também funções entre si e a lógica dos retornos antecipados, seguindo
+  `resources/js/app/users/Form.vue`.
 - **Formato:** em PHP, JavaScript e templates, limite linhas a aproximadamente 100 colunas.
   Separe visualmente declaração de variáveis e chamadas subsequentes, blocos de controle e o
   retorno final da função com linhas em branco, seguindo os arquivos vizinhos.
