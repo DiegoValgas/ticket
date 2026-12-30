@@ -150,7 +150,7 @@ class Api
                 $this->url->get(),
                 [
                     'headers' => $this->headers,
-                    'body' => json_encode($body),
+                    'body' => $body === [] ? '{}' : json_encode($body),
                 ]
             );
             $response = json_decode($response->getBody()->getContents());
